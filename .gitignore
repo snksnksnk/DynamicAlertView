@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Local reference material, not part of the package
+original-sha256.txt
+ReferenceImages/
+Example/*.png
