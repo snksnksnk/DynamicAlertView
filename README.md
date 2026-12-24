@@ -124,3 +124,7 @@ The alert is app-owned; iOS continues to control the status bar and hardware isl
 Setting `TEST_RUNNER_DUO=1` for `xcodebuild test` makes another simulator report itself as an iPhone Duo. That covers Duo's motion and touch handling, not its real screen or camera.
 
 To check folding while an alert is showing, launch `RegressionHost` with `-send-after 1` and fold the Duo once the alert is up. It writes the alert's position on every frame to `Documents/trace.csv`.
+
+## License
+
+DynamicAlertView is available under the [MIT License](LICENSE).
